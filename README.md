@@ -13,7 +13,7 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 ## The list
 
 <!-- list:start -->
-**434 projects** across 13 platforms, last checked 2026-12-04. 114 working, 215 in beta, 87 early. 321 are static recompilations, 60 decompilations, 50 game-specific runtimes and 3 emulator forks.
+**434 projects** across 13 platforms, last checked 2026-12-05. 113 working, 215 in beta, 87 early. 321 are static recompilations, 60 decompilations, 50 game-specific runtimes and 3 emulator forks.
 
 [Xbox 360](#xbox-360) (84) · [N64](#n64) (42) · [PS4](#ps4) (28) · [PS1](#ps1) (29) · [PS2](#ps2) (61) · [PS3](#ps3) (15) · [PSP](#psp) (1) · [Xbox](#xbox) (43) · [GameCube](#gamecube) (17) · [Wii](#wii) (8) · [Wii U](#wii-u) (5) · [Switch](#switch) (48) · [Other](#other) (53)
 
@@ -35,7 +35,6 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 | Spider-Man: Edge of Time | [EdgeOfTimeRecompiled](https://github.com/goliathret/EdgeOfTimeRecomp) | Static recompilation | 🟢 Working | Windows, macOS, Linux | Unofficial port of the Xbox 360 version with graphics settings, native mouse and keyboard aiming, and wide controller support. v1.0.0 is out. Bring your own game files. |
 | Splatterhouse (2010) | [Splatterhouse Recompiled](https://github.com/0c0de/splatterhouse-decomp) | Static recompilation | 🟢 Working | Windows | ReXGlue recomp; README says playable end to end with DLC, 60 FPS, ultrawide. v0.3 (20 Oct); installer builds from your ISO. Needs a D3D12 GPU with ROVs and your own Xbox 360 copy. |
 | SSX | [Project Avalanche](https://github.com/MnkyArts/ProjectAvalanche) | Game-specific runtime | 🟢 Working | Windows, Linux | Rust/Bevy reimplementation (AI-assisted), not a decomp or recomp; no EA code or data shipped. v0.4.2 (22 Nov) playable start to finish, online, mods. Needs your own Xbox 360 ISO. |
-| [Tekken 6](https://portedgames.com/tekken-6-pc/) | [Tekken 6 Native Online](https://github.com/Ekspym/Tekken6-native-online) | Static recompilation | 🟢 Working | Windows | ReXGlue recomp built from your own USA/Europe Rev 1 disc image, with GGPO rollback, ranked lobbies and practice mode. Versus only; based on mahmoud-mess/tekken6-recomp. |
 | Viva Piñata: Trouble in Paradise | [ReTiP](https://github.com/SolarCookies/TiP-Recomp) | Static recompilation | 🟢 Working | Windows, Linux, macOS, iOS | ReXGlue recomp with a native renderer, mod manager, unlocked FPS. 1.14.0 (24 Oct) adds Mac and iOS; renderer backend source not public. Needs your own retail disc. |
 | WWE SmackDown vs. Raw 2011 | [WWE SmackDown vs. Raw 2011 PC Port](https://github.com/KaikoClanworth1/wwe-svr2011-pc) | Static recompilation | 🟢 Working | Windows, Android | ReXGlue port up to 4K/60 with ultrawide, custom entrance music and movies, a Mod Maker and an Android build. Installs from your own Xbox 360 disc image. |
 | Ace Combat 6: Fires of Liberation | [GracemeriaRecomp](https://github.com/Dipshet/GracemeriaRecomp) | Static recompilation | 🟡 Beta | Windows, Linux | XenonRecomp port of the US release. Releases and install steps removed on 3 Dec 2026, the day AC6Recomp got a DMCA notice; source only now. Needs your own US disc image. |
@@ -104,6 +103,7 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 | [Sonic the Hedgehog (2006)](https://portedgames.com/sonic-06-pc/) | [Marathon Recompiled](https://github.com/sonicnext-dev/MarathonRecomp) | Static recompilation | 🟠 Early | Windows, Linux, macOS | XenonRecomp/XenosRecomp port of the Xbox 360 game. No releases yet: README says it is not meant for public use until an official release. Needs your own game files. |
 | Crackdown | [Crackdown Recomp](https://github.com/Unowa001/crackdown-recomp) | Static recompilation | ⚫ Offline | Windows | ReXGlue port of the 2007 game: 60 fps, up to 4K, ultrawide, mouse and keyboard, System Link co-op. Launcher installs from your own disc dump; Crackdown 2 support in beta. |
 | Ninja Gaiden II | [Ninja's Dawn](https://github.com/TheSaltTrader/Ninja-s-Dawn---A-Ninja-Gaiden-2-Recompilation-Project) | Static recompilation | ⚫ Offline | Windows | ReXGlue port of the 2008 original by TheSaltTrader, released Sept 2026. The original repository now returns 404; copies by others keep the source but have no release builds. |
+| [Tekken 6](https://portedgames.com/tekken-6-pc/) | [Tekken 6 Native Online](https://github.com/Ekspym/Tekken6-native-online) | Static recompilation | ⚫ Offline | Windows | ReXGlue recomp built from your own USA/Europe Rev 1 disc image, with GGPO rollback, ranked lobbies and practice mode. Versus only; based on mahmoud-mess/tekken6-recomp. |
 | Ace Combat 6: Fires of Liberation | [AC6Recomp](undefined) | Static recompilation | 🔴 Taken down | Windows | Taken down by a Bandai Namco DMCA notice on 3 Dec 2026. ReXGlue-based beta with 60 FPS, resolution scaling, ultrawide and mouse controls. Needed your own US copy. |
 
 ### N64
