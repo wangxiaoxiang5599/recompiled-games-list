@@ -13,7 +13,7 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 ## The list
 
 <!-- list:start -->
-**434 projects** across 13 platforms, last checked 2026-12-15. 112 working, 213 in beta, 87 early. 321 are static recompilations, 60 decompilations, 50 game-specific runtimes and 3 emulator forks.
+**434 projects** across 13 platforms, last checked 2026-12-16. 112 working, 212 in beta, 87 early. 321 are static recompilations, 60 decompilations, 50 game-specific runtimes and 3 emulator forks.
 
 [Xbox 360](#xbox-360) (84) · [N64](#n64) (42) · [PS4](#ps4) (28) · [PS1](#ps1) (29) · [PS2](#ps2) (61) · [PS3](#ps3) (15) · [PSP](#psp) (1) · [Xbox](#xbox) (43) · [GameCube](#gamecube) (17) · [Wii](#wii) (8) · [Wii U](#wii-u) (5) · [Switch](#switch) (48) · [Other](#other) (53)
 
@@ -174,7 +174,6 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 | [inFAMOUS Second Son](https://portedgames.com/infamous-second-son-pc/) | [iss_pc](https://github.com/HayatoG/iss_pc) | Game-specific runtime | 🟡 Beta | Linux, Windows | Native port: the game’s own x86-64 code runs on a rebuilt PS4 runtime, GPU via Vulkan. First chapters play, 20-30 fps on an RTX 2060. Needs your own CUSA00223 1.07 dump. |
 | Knack | [knack_pc](https://github.com/AbdelmoumenDeghbouche/knack_pc) | Game-specific runtime | 🟡 Beta | Windows, Linux | Runs your eboot.bin natively on a custom PS4 runtime with the shadPS4 video core; from wipeout_pc. v0.1.4 (26 Oct): first chapters play up to 120 fps. Needs your CUSA00068 1.10 dump. |
 | Sengoku Basara 4 Sumeragi | [basara4-native-pc](https://github.com/razzconnect/basara4-native-pc) | Game-specific runtime | 🟡 Beta | Windows | The PS4 x86-64 code runs directly on re-implemented system libraries, with Vulkan graphics and a launcher. v1.0.8 (10 Nov). Needs your own PS4 dump (CUSA01159). |
-| Shadow of the Colossus (PS4 remake) | [Pink-shadPS4](https://github.com/luizgustavs/Pink-shadPS4) | Emulator fork | 🟡 Beta | Windows | shadPS4 fork and launcher with fixes for this game, tuned for NVIDIA on Windows. 0.5.0 is faster but flickers more than 0.4.0. Needs your own game dump. |
 | [The Order: 1886](https://portedgames.com/the-order-1886-pc/) | [theorder1886-port](https://github.com/mateussmeneses/theorder1886-port) | Game-specific runtime | 🟡 Beta | Windows | Runs the game's own x86-64 code with a game-specific runtime and shadPS4 graphics; forked from the God of War III port. Prologue verified so far. |
 | [Uncharted: The Nathan Drake Collection](https://portedgames.com/uncharted-nathan-drake-collection-pc/) | [uncharted_pc (SuperMedo); separate beta by BilalReloaded](https://github.com/Supermedo/uncharted_pc) | Game-specific runtime | 🟡 Beta | Windows | All three games from one launcher; DLSS / FSR and frame generation. Known crashes in Uncharted 2 and 3. |
 | Unicorn Overlord | [Unicorn Overlord PC (vwport)](https://github.com/hachi23/unicorn_overlord_pc) | Game-specific runtime | 🟡 Beta | Windows, Linux | Runs the PS4 executable natively with about 700 reimplemented system functions and shadPS4's video core. Played through chapter 1, not to the end. Needs your own CUSA36381 1.04 dump. |
@@ -185,6 +184,7 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 | [EA Sports UFC 4](https://portedgames.com/ea-sports-ufc-pc/) | [UFC4-PC-Port](https://github.com/schans-arg/UFC4-PC-Port) | Game-specific runtime | 🟠 Early | Windows | Experimental preview on the UFC 3 port's runtime; Fight Now and early Career tested by the author. One release, 0.0.11-preview.1 (17 Oct). Needs your own CUSA14209 v28.00 dump. |
 | [The Last Guardian](https://portedgames.com/the-last-guardian-pc/) | [tlg_pc](https://github.com/HayatoG/tlg_pc) | Game-specific runtime | 🟠 Early | Linux, Windows | Built on the gow3_pc / bloodborne_pc runtime with shadPS4 graphics. Gameplay works in 10+ minute sessions; Windows not yet tested in game. |
 | [Gran Turismo Sport](https://portedgames.com/gran-turismo-pc/) | [RyGT](https://github.com/mlgprorektm8/RyGT) | Game-specific runtime | ⚫ Offline | Windows | Menus and races work offline; no online play. Fork of Ryty with a shadPS4-derived renderer. |
+| Shadow of the Colossus (PS4 remake) | [Pink-shadPS4](https://github.com/luizgustavs/Pink-shadPS4) | Emulator fork | ⚫ Offline | Windows | shadPS4 fork and launcher with fixes for this game, tuned for NVIDIA on Windows. 0.5.0 is faster but flickers more than 0.4.0. Needs your own game dump. |
 
 ### PS1
 
