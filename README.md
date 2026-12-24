@@ -13,7 +13,7 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 ## The list
 
 <!-- list:start -->
-**498 projects** across 13 platforms, last checked 2026-12-23. 119 working, 261 in beta, 95 early. 370 are static recompilations, 73 decompilations, 52 game-specific runtimes and 3 emulator forks.
+**498 projects** across 13 platforms, last checked 2026-12-24. 119 working, 261 in beta, 95 early. 370 are static recompilations, 73 decompilations, 52 game-specific runtimes and 3 emulator forks.
 
 [Xbox 360](#xbox-360) (92) · [N64](#n64) (47) · [PS4](#ps4) (30) · [PS1](#ps1) (30) · [PS2](#ps2) (88) · [PS3](#ps3) (19) · [PSP](#psp) (1) · [Xbox](#xbox) (44) · [GameCube](#gamecube) (17) · [Wii](#wii) (9) · [Wii U](#wii-u) (5) · [Switch](#switch) (54) · [Other](#other) (62)
 
