@@ -191,6 +191,53 @@
     ]
   },
   {
+    "id": "ghwor-ultimate-edition",
+    "game": "Guitar Hero: Warriors of Rock",
+    "console": "Xbox 360",
+    "project": "GHWoR Ultimate Edition",
+    "url": "https://github.com/ElGuslml/GHWoR-Ultimate-Edition",
+    "method": "Static recompilation",
+    "stage": "Working",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "note": "v2.4.0 (27 Dec): high frame rates, Xbox guitars and drums, songs imported from your other Guitar Hero games. macOS is a beta. Needs your own Xbox 360 copy (US disc tested).",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "GHWoR-Ultimate-Edition README and releases (checked 2026-12-28)",
+        "url": "https://github.com/ElGuslml/GHWoR-Ultimate-Edition"
+      }
+    ]
+  },
+  {
+    "id": "larecomp",
+    "game": "Midnight Club: Los Angeles",
+    "console": "Xbox 360",
+    "project": "LARecomp",
+    "url": "https://github.com/mzzvxm/LARecomp",
+    "method": "Static recompilation",
+    "stage": "Working",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "note": "Stable since 1.0.0 (23 Dec); 1.0.7 on 27 Dec. The launcher builds it from your own Complete Edition. High FPS, mods, online play, Xenia and RPCS3 save import. Mac needs Apple silicon, macOS 26.",
+    "added": "2026-10-21",
+    "lastChecked": "2026-12-28",
+    "entry": "https://portedgames.com/midnight-club-los-angeles-pc/",
+    "sources": [
+      {
+        "label": "LARecomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/mzzvxm/LARecomp"
+      }
+    ]
+  },
+  {
     "id": "rayman3-hd-recompiled",
     "game": "Rayman 3 HD",
     "console": "Xbox 360",
@@ -543,6 +590,29 @@
     ]
   },
   {
+    "id": "codborewrite",
+    "game": "Call of Duty: Black Ops",
+    "console": "Xbox 360",
+    "project": "CoDBoRewrite",
+    "url": "https://github.com/GaetanVigner/CoDBoRewrite",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Author calls it beta; tests cover the first level, Operation 40. v2026.12.14, AI-assisted. Needs your own USA/Europe Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "CoDBoRewrite README and releases (checked 2026-12-28)",
+        "url": "https://github.com/GaetanVigner/CoDBoRewrite"
+      }
+    ]
+  },
+  {
     "id": "mw2-recomp-android",
     "game": "Call of Duty: Modern Warfare 2",
     "console": "Xbox 360",
@@ -605,6 +675,29 @@
       {
         "label": "Condemned2Recomp README (checked 2026-10-17)",
         "url": "https://github.com/psxrestore/Condemned2Recomp"
+      }
+    ]
+  },
+  {
+    "id": "crackdownrewrite",
+    "game": "Crackdown",
+    "console": "Xbox 360",
+    "project": "CrackdownRewrite",
+    "url": "https://github.com/GaetanVigner/CrackdownRewrite",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Follows saulob's port, moved to the Any360 Vulkan renderer. v2026.12.14, AI-assisted. Needs your own Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "CrackdownRewrite README and releases (checked 2026-12-28)",
+        "url": "https://github.com/GaetanVigner/CrackdownRewrite"
       }
     ]
   },
@@ -1042,6 +1135,29 @@
     ]
   },
   {
+    "id": "reliberty",
+    "game": "Grand Theft Auto IV (Xbox 360 version)",
+    "console": "Xbox 360",
+    "project": "reliberty",
+    "url": "https://github.com/azhvibes/reliberty",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Playable at up to 60 fps with a PC settings menu, mouse look and gyro. v0.10.0 (21 Dec) builder, no game code. No Episodes. Needs your own Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "reliberty README and releases (checked 2026-12-28)",
+        "url": "https://github.com/azhvibes/reliberty"
+      }
+    ]
+  },
+  {
     "id": "theft4-gta-iv-ios",
     "game": "Grand Theft Auto IV (Xbox 360 version)",
     "console": "Xbox 360",
@@ -1156,28 +1272,6 @@
     ]
   },
   {
-    "id": "larecomp",
-    "game": "Midnight Club: Los Angeles",
-    "console": "Xbox 360",
-    "project": "LARecomp",
-    "url": "https://github.com/mzzvxm/LARecomp",
-    "method": "Static recompilation",
-    "stage": "Beta",
-    "platforms": [
-      "Windows"
-    ],
-    "note": "Separate ReXGlue project for the Complete Edition: menus, free roam and races work, correct physics above 30 FPS. No releases; build it yourself with your own extracted game.",
-    "added": "2026-10-21",
-    "lastChecked": "2026-12-27",
-    "entry": null,
-    "sources": [
-      {
-        "label": "LARecomp README (checked 2026-10-21)",
-        "url": "https://github.com/mzzvxm/LARecomp"
-      }
-    ]
-  },
-  {
     "id": "mcla-recomp",
     "game": "Midnight Club: Los Angeles",
     "console": "Xbox 360",
@@ -1189,14 +1283,37 @@
       "Windows",
       "Linux"
     ],
-    "note": "Complete Edition only. Recompiled code is generated on your machine by a build script. Career and races play on D3D12. Vulkan is barely tested.",
+    "note": "Author stopped maintaining the PC version and recommends LARecomp; only PS5 updates continue. Last release 1.0.14 (29 Oct). Complete Edition only, built by a script. Career and races play on D3D12.",
     "added": "2026-10-17",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-28",
+    "entry": "https://portedgames.com/midnight-club-los-angeles-pc/",
+    "sources": [
+      {
+        "label": "mcla-recomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/holdmysocks/mcla-recomp"
+      }
+    ]
+  },
+  {
+    "id": "mirrorsedgerewrite",
+    "game": "Mirror's Edge",
+    "console": "Xbox 360",
+    "project": "MirrorsEdgeRewrite",
+    "url": "https://github.com/GaetanVigner/MirrorsEdgeRewrite",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Author calls it beta and says the first level is playable on its Vulkan renderer. v0.1.865.1 (17 Dec), AI-assisted. Needs your own USA Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
     "entry": null,
     "sources": [
       {
-        "label": "mcla-recomp README (checked 2026-10-17)",
-        "url": "https://github.com/holdmysocks/mcla-recomp"
+        "label": "MirrorsEdgeRewrite README and releases (checked 2026-12-28)",
+        "url": "https://github.com/GaetanVigner/MirrorsEdgeRewrite"
       }
     ]
   },
@@ -1502,6 +1619,144 @@
     ]
   },
   {
+    "id": "giantsrecomp",
+    "game": "Skylanders: Giants",
+    "console": "Xbox 360",
+    "project": "GiantsRecomp",
+    "url": "https://github.com/tsapZ/GiantsRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "v0.11.0-beta.8 (28 Dec). Players have reached the final level. Real Portal of Power or an on-screen one. Mostly AI-written. Needs your own North American Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "GiantsRecomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/tsapZ/GiantsRecomp"
+      }
+    ]
+  },
+  {
+    "id": "imaginatorsrecomp",
+    "game": "Skylanders: Imaginators",
+    "console": "Xbox 360",
+    "project": "ImaginatorsRecomp",
+    "url": "https://github.com/tsapZ/ImaginatorsRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "v0.12.0-beta.4 (28 Dec). Finished by a player, says the author. Real portal or an on-screen one. Mostly AI-written. Needs your own Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "ImaginatorsRecomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/tsapZ/ImaginatorsRecomp"
+      }
+    ]
+  },
+  {
+    "id": "ssarecomp",
+    "game": "Skylanders: Spyro's Adventure",
+    "console": "Xbox 360",
+    "project": "SSARecomp",
+    "url": "https://github.com/tsapZ/SSARecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "v0.12.0-beta.7 (28 Dec). Finished by players, says the author. Works with a real Portal of Power or an on-screen one. Mostly AI-written. Needs your own Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "SSARecomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/tsapZ/SSARecomp"
+      }
+    ]
+  },
+  {
+    "id": "superchargersrecomp",
+    "game": "Skylanders: SuperChargers",
+    "console": "Xbox 360",
+    "project": "SuperChargersRecomp",
+    "url": "https://github.com/tsapZ/SuperChargersRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "v0.12.0-beta.2 (28 Dec). Only the first levels played by hand so far. Real portal or an on-screen one. Mostly AI-written. Needs your own Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "SuperChargersRecomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/tsapZ/SuperChargersRecomp"
+      }
+    ]
+  },
+  {
+    "id": "swapforcerecomp",
+    "game": "Skylanders: Swap Force",
+    "console": "Xbox 360",
+    "project": "SwapForceRecomp",
+    "url": "https://github.com/tsapZ/SwapForceRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "v0.12.0-beta.1 (28 Dec). A player has reached the final level. Real USB portals or an on-screen one. Mostly AI-written. Needs your own Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "SwapForceRecomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/tsapZ/SwapForceRecomp"
+      }
+    ]
+  },
+  {
+    "id": "trapteamrecomp",
+    "game": "Skylanders: Trap Team",
+    "console": "Xbox 360",
+    "project": "TrapTeamRecomp",
+    "url": "https://github.com/tsapZ/TrapTeamRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "v0.12.0-beta.3 (28 Dec). Played up to chapter 17 of 18. Real Traptanium portal or an on-screen one. Mostly AI-written. Needs your own Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "TrapTeamRecomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/tsapZ/TrapTeamRecomp"
+      }
+    ]
+  },
+  {
     "id": "free-riders-recompiled",
     "game": "Sonic Free Riders",
     "console": "Xbox 360",
@@ -1644,6 +1899,29 @@
     ]
   },
   {
+    "id": "thesimpsonsgamerewrite",
+    "game": "The Simpsons Game",
+    "console": "Xbox 360",
+    "project": "TheSimpsonsGameRewrite",
+    "url": "https://github.com/GaetanVigner/TheSimpsonsGameRewrite",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Follows YesterMester's port, on the Any360 Vulkan renderer. v0.1.1073.1 (22 Dec), AI-assisted. Repo includes recompiled game code. Needs your own copy.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "TheSimpsonsGameRewrite README and releases (checked 2026-12-28)",
+        "url": "https://github.com/GaetanVigner/TheSimpsonsGameRewrite"
+      }
+    ]
+  },
+  {
     "id": "top-spin-4-recomp",
     "game": "Top Spin 4",
     "console": "Xbox 360",
@@ -1734,6 +2012,29 @@
     ]
   },
   {
+    "id": "svr2009rewrite",
+    "game": "WWE SmackDown vs. Raw 2009",
+    "console": "Xbox 360",
+    "project": "SvR2009Rewrite",
+    "url": "https://github.com/GaetanVigner/SvR2009Rewrite",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Author calls it beta; tests cover menus and one-on-one matches. v0.1.865.1 (17 Dec), AI-assisted. Needs your own USA/Europe Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "SvR2009Rewrite README and releases (checked 2026-12-28)",
+        "url": "https://github.com/GaetanVigner/SvR2009Rewrite"
+      }
+    ]
+  },
+  {
     "id": "ac6recomp-rapidsamphire",
     "game": "Ace Combat 6: Fires of Liberation",
     "console": "Xbox 360",
@@ -1753,6 +2054,29 @@
       {
         "label": "rapidsamphire/AC6Recomp README (checked 2026-10-17)",
         "url": "https://github.com/rapidsamphire/AC6Recomp"
+      }
+    ]
+  },
+  {
+    "id": "burnoutparadiserewrite",
+    "game": "Burnout Paradise",
+    "console": "Xbox 360",
+    "project": "BurnoutParadiseRewrite",
+    "url": "https://github.com/GaetanVigner/BurnoutParadiseRewrite",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Alpha: reaches the menus and drives in Paradise City in a 10-minute test. v0.1.1025.1 (22 Dec), AI-assisted. Needs your own Ultimate Box disc (Japan/Europe).",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "BurnoutParadiseRewrite README and releases (checked 2026-12-28)",
+        "url": "https://github.com/GaetanVigner/BurnoutParadiseRewrite"
       }
     ]
   },
@@ -1893,6 +2217,28 @@
     ]
   },
   {
+    "id": "rusty-mcla",
+    "game": "Midnight Club: Los Angeles",
+    "console": "Xbox 360",
+    "project": "Rusty MCLA",
+    "url": "https://github.com/holdmysocks/rusty-mcla",
+    "method": "Decompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "New Rust engine, not a recompilation: the game's functions are ported one by one, about 17% closed. Early development, 0.26.0 (25 Dec). Needs your own Complete Edition. No online play yet.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": "https://portedgames.com/midnight-club-los-angeles-pc/",
+    "sources": [
+      {
+        "label": "rusty-mcla README and releases (checked 2026-12-28)",
+        "url": "https://github.com/holdmysocks/rusty-mcla"
+      }
+    ]
+  },
+  {
     "id": "mkvdcu-recomp",
     "game": "Mortal Kombat vs. DC Universe",
     "console": "Xbox 360",
@@ -1980,6 +2326,52 @@
       {
         "label": "MarathonRecomp README (checked 2026-10-21)",
         "url": "https://github.com/sonicnext-dev/MarathonRecomp"
+      }
+    ]
+  },
+  {
+    "id": "splitsecondrewrite",
+    "game": "Split/Second",
+    "console": "Xbox 360",
+    "project": "SplitSecondRewrite",
+    "url": "https://github.com/GaetanVigner/SplitSecondRewrite",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "README says alpha: menus and the first race play; races were slow in its last benchmark. v0.1.873.1 (18 Dec), AI-assisted. Needs your own USA/Europe disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "SplitSecondRewrite README and releases (checked 2026-12-28)",
+        "url": "https://github.com/GaetanVigner/SplitSecondRewrite"
+      }
+    ]
+  },
+  {
+    "id": "tdurewrite",
+    "game": "Test Drive Unlimited",
+    "console": "Xbox 360",
+    "project": "TDURewrite",
+    "url": "https://github.com/GaetanVigner/TDURewrite",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "README says alpha: loads a save and drives on Oahu with sound; not played through. v2026.12.14, AI-assisted. Needs your own European Xbox 360 disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "TDURewrite README and releases (checked 2026-12-28)",
+        "url": "https://github.com/GaetanVigner/TDURewrite"
       }
     ]
   },
@@ -2216,6 +2608,29 @@
       {
         "label": "ConkerBFDReloaded README (checked 2026-10-21)",
         "url": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded"
+      }
+    ]
+  },
+  {
+    "id": "sloprano-64",
+    "game": "Conker's Bad Fur Day",
+    "console": "N64",
+    "project": "Sloprano 64",
+    "url": "https://github.com/sholdee/conker-decomp",
+    "method": "Decompilation",
+    "stage": "Working",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Built from a complete matching decomp, with RT64: widescreen, high frame rates, free camera, split screen. v1.1.4 (27 Dec) fixes NVIDIA cards. Needs your own US ROM.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "conker-decomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/sholdee/conker-decomp"
       }
     ]
   },
@@ -4980,6 +5395,28 @@
     ]
   },
   {
+    "id": "ae3-port",
+    "game": "Ape Escape 3",
+    "console": "PS2",
+    "project": "ae3-port (Open-Ape)",
+    "url": "https://github.com/Open-Ape/ae3-port",
+    "method": "Decompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Built from ae3-decomp, needs no BIOS. Early test version v0.1.2 (24 Dec); one player finished it, most mini games are untested. Needs your own US disc (SCUS-97501).",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "ae3-port README and releases (checked 2026-12-28)",
+        "url": "https://github.com/Open-Ape/ae3-port"
+      }
+    ]
+  },
+  {
     "id": "crashwoc-nuworld",
     "game": "Crash Bandicoot: The Wrath of Cortex",
     "console": "PS2",
@@ -5983,13 +6420,13 @@
     "method": "Decompilation",
     "stage": "Early",
     "platforms": [],
-    "note": "Matching decompilation, about 85% of functions matched (NTSC-U and PAL); a native PC port is planned. No releases, nothing to play yet. Needs your own disc.",
+    "note": "Matching decompilation (NTSC-U and PAL), nothing to play by itself. The playable Windows port built from it is ae3-port. Needs your own disc.",
     "added": "2026-12-21",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-28",
     "entry": null,
     "sources": [
       {
-        "label": "ae3-decomp README (checked 2026-12-21)",
+        "label": "ae3-decomp README and releases (checked 2026-12-28)",
         "url": "https://github.com/Open-Ape/ae3-decomp"
       }
     ]
@@ -6152,6 +6589,28 @@
       {
         "label": "godhand-port README and releases (checked 2026-10-28)",
         "url": "https://github.com/Ryzellx/godhand-port"
+      }
+    ]
+  },
+  {
+    "id": "godhand-recomp",
+    "game": "God Hand",
+    "console": "PS2",
+    "project": "God Hand Recompiled",
+    "url": "https://github.com/LasVola/godhand-recomp",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Played from the start into stage 3 at 60 fps; later stages not tried yet. No releases: you build it yourself. Needs your own US disc.",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "godhand-recomp README and releases (checked 2026-12-28)",
+        "url": "https://github.com/LasVola/godhand-recomp"
       }
     ]
   },
@@ -6884,15 +7343,16 @@
     "method": "Static recompilation",
     "stage": "Beta",
     "platforms": [
-      "Windows"
+      "Windows",
+      "Linux"
     ],
-    "note": "v0.1.268 (21 Dec); most modes playable, not finished, often under 60 fps. Installer builds it on your PC; Linux from source. Needs your own GT5 disc dump (EU/NA/Asia, 1.00-2.17).",
+    "note": "v1.4.1 (27 Dec); most modes playable. Fast PCs reach 60+ fps in races, older 4-core CPUs stay under 30. Online needs the Master Mod. Linux from source. Needs your own GT5 disc.",
     "added": "2026-12-21",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-28",
     "entry": null,
     "sources": [
       {
-        "label": "gt5-recomp README and releases (checked 2026-12-21)",
+        "label": "gt5-recomp README and releases (checked 2026-12-28)",
         "url": "https://github.com/MormonFTP-hub/gt5-recomp"
       }
     ]
@@ -8681,6 +9141,28 @@
     ]
   },
   {
+    "id": "zebes",
+    "game": "Metroid Prime Trilogy",
+    "console": "Wii",
+    "project": "Zebes",
+    "url": "https://github.com/Azrapha3l/zebes",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "All three games, with dual-stick or mouse and keyboard controls on a Vulkan renderer. v0.4.0 (27 Dec); active fixes. Builds from your own US Trilogy disc (R3ME01).",
+    "added": "2026-12-28",
+    "lastChecked": "2026-12-28",
+    "entry": null,
+    "sources": [
+      {
+        "label": "zebes README and releases (checked 2026-12-28)",
+        "url": "https://github.com/Azrapha3l/zebes"
+      }
+    ]
+  },
+  {
     "id": "nsmbw-multiplayer-recomp",
     "game": "New Super Mario Bros. Wii",
     "console": "Wii",
@@ -9366,22 +9848,22 @@
     "id": "pokel-arecomp",
     "game": "Pokémon Legends: Arceus",
     "console": "Switch",
-    "project": "PokeL-ARecomp",
-    "url": "https://github.com/fabioschmidt01/PokeL-ARecomp",
+    "project": "Ceus (formerly PokeL-ARecomp)",
+    "url": "https://github.com/Dittobyte/Ceus",
     "method": "Static recompilation",
     "stage": "Beta",
     "platforms": [
       "Windows",
       "Linux"
     ],
-    "note": "Development paused; repo offered for transfer. v0.27.3 (6 Dec): towns, field and battles play, with audio hiss. Needs your own NSP/XCI, update 1.1.1 and prod.keys from your Switch.",
+    "note": "Development paused, looking for a new maintainer. v0.29.1 (27 Dec), capped at 30 fps; fixes blank dialogue on AMD Linux. Needs your own game dump, update 1.1.1 and prod.keys.",
     "added": "2026-12-21",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-28",
     "entry": null,
     "sources": [
       {
-        "label": "PokeL-ARecomp README and releases (checked 2026-12-21)",
-        "url": "https://github.com/fabioschmidt01/PokeL-ARecomp"
+        "label": "Ceus README and releases (checked 2026-12-28)",
+        "url": "https://github.com/Dittobyte/Ceus"
       }
     ]
   },
