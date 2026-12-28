@@ -13,7 +13,7 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 ## The list
 
 <!-- list:start -->
-**519 projects** across 13 platforms, last checked 2026-12-28. 122 working, 273 in beta, 100 early. 388 are static recompilations, 76 decompilations, 52 game-specific runtimes and 3 emulator forks.
+**519 projects** across 13 platforms, last checked 2026-12-28. 122 working, 273 in beta, 99 early. 388 are static recompilations, 76 decompilations, 52 game-specific runtimes and 3 emulator forks.
 
 [Xbox 360](#xbox-360) (109) · [N64](#n64) (48) · [PS4](#ps4) (30) · [PS1](#ps1) (30) · [PS2](#ps2) (90) · [PS3](#ps3) (19) · [PSP](#psp) (1) · [Xbox](#xbox) (44) · [GameCube](#gamecube) (17) · [Wii](#wii) (10) · [Wii U](#wii-u) (5) · [Switch](#switch) (54) · [Other](#other) (62)
 
@@ -344,10 +344,10 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 | Tokyo Xtreme Racer: Drift 2 | [Tokyo Xtreme Racer Drift 2](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2) | Static recompilation | 🟠 Early | Windows, Linux, macOS | ps2-native-recomp with game-specific patches and launcher. v0.1.16 (21 Dec): Hakone time attack finishes and saves; Conquest only reaches name entry. Needs your own disc (SLUS-21394). |
 | Tokyo Xtreme Racer: Zero | [Tokyo Xtreme Racer Zero](https://github.com/PipeKnight/tokyo-xtreme-racer-zero) | Static recompilation | 🟠 Early | Windows, Linux, macOS | ps2-native-recomp with game-specific patches and launcher. v0.1.15 (21 Dec): Quest driving, a battle and save reload tested; no retail disc tested yet. Needs your own disc (SLES-50115). |
 | Valkyrie Profile 2: Silmeria | [VP2S_Recomp](https://github.com/TheBozos/VP2S_Recomp) | Static recompilation | 🟠 Early | Windows | PS2Recomp port. No release; build it from source. Plays to the start of chapter 1; the native runner reaches towns, first battle in progress. Needs your own USA disc (SLUS-21452). |
-| [WWE SmackDown! Here Comes the Pain](https://portedgames.com/wwe-smackdown-here-comes-the-pain-pc/) | [HCTP Recompiled](https://github.com/BigDaddyJRich/hctp-recomp) | Static recompilation | 🟠 Early | Windows | PS2Recomp test build v0.3.4 (28 Oct): exhibition, Season, entrances and commentary run at 60 FPS; online and PPV not yet. Builds the game from your own USA disc (30-90 min). |
 | Downhill Domination | [Recomp-Domination](https://github.com/pedrohenrique505/Recomp-Domination) | Static recompilation | ⚫ Offline | Linux | PS2Recomp to native Linux; not playable yet (reaches the title screen and main menu). No releases; build it with your own USA disc (SCUS-971.77). |
 | Ridge Racer V | [Fukami](https://github.com/danisandoval/fukami) | Static recompilation | ⚫ Offline | Windows, macOS, Linux | MIPS code translated to C++ with PCSX2's GS underneath: native 60 fps, real widescreen, up to 8x resolution. Steam Deck installer included. Needs your own USA disc (SLUS-20002). |
 | TimeSplitters | [Timesplitters](https://github.com/GTTeancum/Timesplitters) | Static recompilation | ⚫ Offline | Windows, Linux | PS2Recomp port; full game claimed, 4-player split screen, widescreen; also a modded original Xbox build. v1.0 (23 Oct), exe holds game code. Needs your own US disc (SLUS-200.90). |
+| [WWE SmackDown! Here Comes the Pain](https://portedgames.com/wwe-smackdown-here-comes-the-pain-pc/) | [HCTP Recompiled](https://github.com/BigDaddyJRich/hctp-recomp) | Static recompilation | ⚫ Offline | Windows | PS2Recomp test build v0.3.4 (28 Oct): exhibition, Season, entrances and commentary run at 60 FPS; online and PPV not yet. Builds the game from your own USA disc (30-90 min). |
 
 ### PS3
 
