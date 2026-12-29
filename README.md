@@ -13,9 +13,9 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 ## The list
 
 <!-- list:start -->
-**519 projects** across 13 platforms, last checked 2026-12-28. 122 working, 273 in beta, 99 early. 388 are static recompilations, 76 decompilations, 52 game-specific runtimes and 3 emulator forks.
+**520 projects** across 13 platforms, last checked 2026-12-29. 122 working, 273 in beta, 99 early. 388 are static recompilations, 76 decompilations, 52 game-specific runtimes and 4 emulator forks.
 
-[Xbox 360](#xbox-360) (109) · [N64](#n64) (48) · [PS4](#ps4) (30) · [PS1](#ps1) (30) · [PS2](#ps2) (90) · [PS3](#ps3) (19) · [PSP](#psp) (1) · [Xbox](#xbox) (44) · [GameCube](#gamecube) (17) · [Wii](#wii) (10) · [Wii U](#wii-u) (5) · [Switch](#switch) (54) · [Other](#other) (62)
+[Xbox 360](#xbox-360) (109) · [N64](#n64) (48) · [PS4](#ps4) (30) · [PS1](#ps1) (30) · [PS2](#ps2) (90) · [PS3](#ps3) (19) · [PSP](#psp) (1) · [Xbox](#xbox) (44) · [GameCube](#gamecube) (17) · [Wii](#wii) (10) · [Wii U](#wii-u) (5) · [Switch](#switch) (54) · [Other](#other) (63)
 
 ### Xbox 360
 
@@ -151,7 +151,6 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 | Perfect Dark | [Miyoo64](https://github.com/mr-finster/miyoo64) | Decompilation | 🟢 Working | Miyoo Mini | Ports for Miyoo Mini handhelds. 1.6.1 (6 Dec) covers 16 N64 decomps, Perfect Dark playable start to finish; also Mario 64, OoT, Mario Kart 64 and more. Needs your own ROMs. |
 | Pilotwings 64 | [Birdman64](https://github.com/NoahVl/Birdman64) | Decompilation | 🟢 Working | Windows, Linux, Android | Builds the Pilotwings 64 decompilation from your own ROM on first start. v1.5.1 (21 Oct): 21:9, high refresh, gamepads, split screen; Android experimental. |
 | Pokémon Snap | [Snap64 Recomp](https://github.com/JackandBeans/Snap64Recomp) | Static recompilation | 🟢 Working | Windows, Linux, macOS | N64Recomp port with RT64; plays like the cartridge by default, with optional widescreen, high frame rate, gyro/mouse aim and photo export. Needs your own US ROM. |
-| Road Rash 64 | [Road Rash 64 Recompiled](https://github.com/linkssy2/RoadRash64Recompiled) | Static recompilation | 🟢 Working | Windows, Linux | N64Recomp port with 60 fps, widescreen, max LOD, split-screen upgrades and experimental online play and MK64 track import. Linux build experimental. Needs your own USA v1.0 ROM. |
 | Rush 2: Extreme Racing USA | [Rush 2 Recompiled](https://github.com/bryantmh/rush2recompiled) | Static recompilation | 🟢 Working | Windows, Linux | Rush 2 recomp with widescreen, interpolated high frame rates, online races and mods. Add your own Rush 1, Rush 2049 or California Speed ROMs to play their tracks too. Own Rush 2 ROM. |
 | Snowboard Kids 2 | [Snowboard Kids 2: Recompiled](https://github.com/cdlewis/snowboardkids2-recomp) | Static recompilation | 🟢 Working | Windows, Linux, macOS | N64Recomp + RT64 port: widescreen, high frame rates, mods and texture packs, Steam Deck support. Stable v2.0.2 releases. Needs your own North American copy. |
 | Star Fox 64 | [Starfox 64: Recompiled](https://github.com/sonicdcer/Starfox64Recomp) | Static recompilation | 🟢 Working | Windows, Linux, macOS | N64Recomp port with RT64 and mod support; v1.0.3 is the latest release. Sibling project to Starship. Needs your own copy of the game. |
@@ -183,6 +182,7 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 | WWF No Mercy | [WWF No Mercy: Recompiled](https://github.com/jessetbh/WWFNoMercyRecomp) | Static recompilation | 🟡 Beta | Windows | N64Recomp + RT64; menus, matches, sound, rumble and flash saves work. Pre-release builds. Needs your own ROM. |
 | WWF WrestleMania 2000 | [WWF WrestleMania 2000: Recompiled](https://github.com/jessetbh/WWFWrestleMania2000Recomp) | Static recompilation | 🟡 Beta | Windows | Part of the same author's AKI wrestling recomp family (N64Recomp + RT64); beta, pre-release builds. Needs your own ROM. |
 | Castlevania: Legacy of Darkness | [LodRecomp](https://github.com/fliperama86/cvlod_recomp) | Static recompilation | 🟠 Early | Windows, Linux, macOS | N64Recomp-based, with the Zelda64Recomp menu. Work in progress toward stable gameplay; v0.2.28 (22 Oct) builds for Windows, Linux, macOS. Needs your own ROM. |
+| Road Rash 64 | [Road Rash 64 Recompiled](https://github.com/linkssy2/RoadRash64Recompiled) | Static recompilation | ⚫ Offline | Windows, Linux | N64Recomp port with 60 fps, widescreen, max LOD, split-screen upgrades and experimental online play and MK64 track import. Linux build experimental. Needs your own USA v1.0 ROM. |
 
 ### PS4
 
@@ -540,6 +540,7 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555376](https://doi.org/10.5281/zenodo
 |---|---|---|---|---|---|
 | Dungeon Keeper | [KeeperFX](https://github.com/dkfans/keeperfx) | Decompilation | 🟢 Working | Windows | Long-running open-source remake of the Dungeon Keeper engine with fixes and new features. v1.4.0 (4 Jul). Needs the original Dungeon Keeper data (e.g. GOG). |
 | [EA Sports Cricket 07](https://portedgames.com/cricket-07/) | [cricket07-browser](https://github.com/Dhaiwat10/cricket07-browser) | Static recompilation | 🟢 Working | Browser (WebGPU), macOS (built locally) | The 2006 Windows game, every x86 function translated to C, then WebAssembly; Direct3D 8 rebuilt on WebGPU. Online 1v1. The play site downloads the game files itself. |
+| [Final Fantasy VI](https://portedgames.com/final-fantasy-vi-hd-2d-pc/) | [Final Fantasy VI HD-2D](https://github.com/saieno/FF6-HD2D) | Emulator fork | 🟢 Working | Windows, Linux | SNES game on a built-in emulator (LakeSnes) with a new 3D renderer, not a recompilation. 1.0.0a (27 Dec) fixes AMD cards. OpenGL 4.5. Best with your own US 1.0 ROM. Source not published. |
 | [Grand Theft Auto: Liberty City Stories (PSP)](https://portedgames.com/gta-liberty-city-stories-pc/) | [LCS Recomp](https://github.com/elmasas/lcs-recomp) | Static recompilation | 🟢 Working | Windows, Linux | PSPRecomp port of the US PSP release (v1.05, ULUS-10041); mouse and keyboard, 60 fps. Needs your own decrypted EBOOT and PSP_GAME folder; PS2 version not supported. |
 | [Harry Potter and the Philosopher's Stone (PC, 2001)](https://portedgames.com/harry-potter-2-chamber-of-secrets-pc/) | [Flipendo](https://github.com/kroplabeskidu/flipendo) | Game-specific runtime | 🟢 Working | Windows, Linux, macOS | Open-source engine for the first two Harry Potter PC games: Philosopher's Stone plays start to finish, Chamber of Secrets in progress. v1.3 (28 Oct). Needs your own game files. |
 | Jetpack Joyride | [jetpackjoyride_nx](https://github.com/NaGaa95/jetpackjoyride_nx) | Game-specific runtime | 🟢 Working | Switch | Homebrew Switch port that runs the Android version (1.104.1) in a small Android layer; offline only. 1.0.2 (3 Nov). Needs your own APK. |
