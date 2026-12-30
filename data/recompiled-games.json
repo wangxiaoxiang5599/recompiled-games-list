@@ -547,6 +547,28 @@
     ]
   },
   {
+    "id": "cod3-xex-recomp",
+    "game": "Call of Duty 3",
+    "console": "Xbox 360",
+    "project": "CallofDuty3-XEXRecomp",
+    "url": "https://github.com/TGP482/CallofDuty3-XEXRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Unofficial PC port built with the Xbox 360 XEX Recomp tool, keyboard and mouse support. Needs your own USA or Europe copy; the first start compiles the game code.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "CallofDuty3-XEXRecomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/TGP482/CallofDuty3-XEXRecomp"
+      }
+    ]
+  },
+  {
     "id": "cod3recomp",
     "game": "Call of Duty 3",
     "console": "Xbox 360",
@@ -790,6 +812,28 @@
       {
         "label": "DOAX2 Recomp README and releases (checked 2026-10-31)",
         "url": "https://github.com/hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation"
+      }
+    ]
+  },
+  {
+    "id": "dead-to-rights-retribution-recomp",
+    "game": "Dead to Rights: Retribution",
+    "console": "Xbox 360",
+    "project": "Dead to Rights: Retribution Recompiled",
+    "url": "https://github.com/zonehammer/DeadToRightsR-Recomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Built from your own disc by the setup. High frame rates, 4K, ultrawide, mouse aim and cheats. Release v0.2.1.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Dead to Rights: Retribution Recompiled README and releases (checked 2026-12-30)",
+        "url": "https://github.com/zonehammer/DeadToRightsR-Recomp"
       }
     ]
   },
@@ -1664,6 +1708,28 @@
     ]
   },
   {
+    "id": "saints-row-xex-recomp",
+    "game": "Saints Row (Xbox 360)",
+    "console": "Xbox 360",
+    "project": "SaintsRow-XEXRecomp",
+    "url": "https://github.com/TGP482/SaintsRow-XEXRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Unofficial PC port built with the Xbox 360 XEX Recomp tool, extended graphics options. Needs your own game files; the first start compiles the game code. V2 release.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "SaintsRow-XEXRecomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/TGP482/SaintsRow-XEXRecomp"
+      }
+    ]
+  },
+  {
     "id": "skate2-recompile-pc",
     "game": "Skate 2",
     "console": "Xbox 360",
@@ -2030,6 +2096,28 @@
       {
         "label": "Trials-ReVolution-Collection README and releases (checked 2026-12-21)",
         "url": "https://github.com/TekRantGaming/Trials-ReVolution-Collection"
+      }
+    ]
+  },
+  {
+    "id": "vampire-rain-recomp",
+    "game": "Vampire Rain",
+    "console": "Xbox 360",
+    "project": "VampireRainRecomp",
+    "url": "https://github.com/Fuzzret/VampireRainPC",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Built by XenonRecomp with a Direct3D 12 renderer. The builder reads your disc and compiles the executable on your PC. Frame-rate options. Release 0.3.6.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "VampireRainRecomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/Fuzzret/VampireRainPC"
       }
     ]
   },
@@ -4405,6 +4493,29 @@
     ]
   },
   {
+    "id": "gravity-rush-remastered-port",
+    "game": "Gravity Rush Remastered",
+    "console": "PS4",
+    "project": "GRRport",
+    "url": "https://github.com/junminlee2004/GRRport",
+    "method": "Game-specific runtime",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Runs the original code natively with a rewritten Vulkan renderer and a runtime memory patcher; your game files are never changed. Pre-release builds from 30 Dec.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "GRRport README and releases (checked 2026-12-30)",
+        "url": "https://github.com/junminlee2004/GRRport"
+      }
+    ]
+  },
+  {
     "id": "tlg-pc",
     "game": "The Last Guardian",
     "console": "PS4",
@@ -4514,6 +4625,30 @@
       {
         "label": "OpenPete website (checked 2026-10-29)",
         "url": "https://openpete.com/"
+      }
+    ]
+  },
+  {
+    "id": "syphon-filter-1-recomp",
+    "game": "Syphon Filter",
+    "console": "PS1",
+    "project": "Syphon Filter Recompiled",
+    "url": "https://github.com/thypirate/syphon-filter-1-recomp",
+    "method": "Static recompilation",
+    "stage": "Working",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "note": "README says the whole game is playable start to finish (v0.6.1). Built on psxrecomp; you need your own copy of the USA disc. Release is a build kit.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Syphon Filter Recompiled README and releases (checked 2026-12-30)",
+        "url": "https://github.com/thypirate/syphon-filter-1-recomp"
       }
     ]
   },
@@ -4736,6 +4871,28 @@
       {
         "label": "hercules-recompiled README (checked 2026-10-21)",
         "url": "https://github.com/obaidr1/hercules-recompiled"
+      }
+    ]
+  },
+  {
+    "id": "ff9-recomp-android",
+    "game": "Final Fantasy IX (PC, with Memoria)",
+    "console": "PS1",
+    "project": "FF9Recomp",
+    "url": "https://github.com/bhuiyah/ff9-recomp-android",
+    "method": "Game-specific runtime",
+    "stage": "Beta",
+    "platforms": [
+      "Android"
+    ],
+    "note": "Runs the PC release with Memoria and Moguri Mod on ARM64 Android, on a rewritten engine and .NET 8 Mono. The app imports your own game files. Release v1.0.72.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "FF9Recomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/bhuiyah/ff9-recomp-android"
       }
     ]
   },
@@ -6907,6 +7064,28 @@
     ]
   },
   {
+    "id": "un5-recomp",
+    "game": "Naruto Shippuden: Ultimate Ninja 5",
+    "console": "PS2",
+    "project": "UN5-PS2Recomp",
+    "url": "https://github.com/zMath3usMSF/UN5-Recomp",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Fork of PS2Recomp with its own GS renderer and VU1 recompiler. Built from your own disc image; the repo has no game code. Release v1.1.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "UN5-PS2Recomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/zMath3usMSF/UN5-Recomp"
+      }
+    ]
+  },
+  {
     "id": "ps2recomp",
     "game": "PlayStation 2 games (tool)",
     "console": "PS2",
@@ -7446,6 +7625,30 @@
     ]
   },
   {
+    "id": "alba-recomp",
+    "game": "Final Fantasy XIII-2",
+    "console": "PS3",
+    "project": "AlbaRecomp",
+    "url": "https://github.com/ps4star/AlbaRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "note": "Builds a native port from your own Steam copy, same translator and launcher as WhiteRecomp. Release v22.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "AlbaRecomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/ps4star/AlbaRecomp"
+      }
+    ]
+  },
+  {
     "id": "gowc-pc",
     "game": "God of War Collection",
     "console": "PS3",
@@ -7586,6 +7789,50 @@
       {
         "label": "Yakumo README (checked 2026-10-21)",
         "url": "https://github.com/TeamGDB/Yakumo"
+      }
+    ]
+  },
+  {
+    "id": "resistance-2-recomp",
+    "game": "Resistance 2",
+    "console": "PS3",
+    "project": "Resistance2Port",
+    "url": "https://github.com/miroslavdanutalexandru-alt/Resistance2Port",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Static recompilation with RPCS3 Vulkan renderer, 60 fps and controller support. Every chapter played, campaign not yet finished in one run. Bring your own copy; setup builds it on your PC.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Resistance2Port README and releases (checked 2026-12-30)",
+        "url": "https://github.com/miroslavdanutalexandru-alt/Resistance2Port"
+      }
+    ]
+  },
+  {
+    "id": "resistance-3-recomp",
+    "game": "Resistance 3",
+    "console": "PS3",
+    "project": "Resistance3Port",
+    "url": "https://github.com/miroslavdanutalexandru-alt/Resistance3Port",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Static recompilation with RPCS3 Vulkan renderer. Every chapter played, campaign not yet finished in one run. No game files distributed; setup builds it on your PC.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Resistance3Port README and releases (checked 2026-12-30)",
+        "url": "https://github.com/miroslavdanutalexandru-alt/Resistance3Port"
       }
     ]
   },
@@ -8185,6 +8432,28 @@
     ]
   },
   {
+    "id": "dw3-xbe-recomp",
+    "game": "Dynasty Warriors 3",
+    "console": "Xbox",
+    "project": "DW3-XBE-Recomp",
+    "url": "https://github.com/XthemastaX/DW3-XBE-Recomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Unofficial native port of the Xbox version, with the Xtreme Legends content from PS2. Needs your own discs; setup does the rest. Release v1.0.3.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "DW3-XBE-Recomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/XthemastaX/DW3-XBE-Recomp"
+      }
+    ]
+  },
+  {
     "id": "enter-the-matrix-remastered",
     "game": "Enter the Matrix",
     "console": "Xbox",
@@ -8203,6 +8472,28 @@
       {
         "label": "Enter-the-Matrix-Remastered README and releases (checked 2026-12-30)",
         "url": "https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered"
+      }
+    ]
+  },
+  {
+    "id": "fcip-xex-recomp",
+    "game": "Far Cry Instincts: Predator",
+    "console": "Xbox",
+    "project": "FCIP-XEXRecomp",
+    "url": "https://github.com/TGP482/FCIP-XEXRecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Unofficial PC port built with the Xbox 360 XEX Recomp tool, keyboard and mouse support. Needs your own game files; the first start compiles the game code. Release V3.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "FCIP-XEXRecomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/TGP482/FCIP-XEXRecomp"
       }
     ]
   },
@@ -9477,6 +9768,28 @@
       {
         "label": "WarioRecomp README and releases (checked 2026-10-31)",
         "url": "https://github.com/santiagovalencia109/Wario-Land-Shake-It-Native-PC"
+      }
+    ]
+  },
+  {
+    "id": "color-splash-nx",
+    "game": "Paper Mario: Color Splash",
+    "console": "Wii U",
+    "project": "Color Splash NX",
+    "url": "https://github.com/BlackDes1/Color-Splash-NX",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Switch"
+    ],
+    "note": "Native Switch port (Atmosphère) by static PowerPC-to-AArch64 recompilation, locked 30 fps handheld. Ships a builder; you supply the game. Release v1.0.1.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Color Splash NX README and releases (checked 2026-12-30)",
+        "url": "https://github.com/BlackDes1/Color-Splash-NX"
       }
     ]
   },
@@ -11387,6 +11700,31 @@
     ]
   },
   {
+    "id": "sf3comp",
+    "game": "Street Fighter III: New Generation, 2nd Impact, 3rd Strike (CPS-3)",
+    "console": "Other",
+    "project": "SF3comp",
+    "url": "https://github.com/tmcleroy/sf3comp",
+    "method": "Static recompilation",
+    "stage": "Working",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "note": "Native CPS-3 ports of the three Street Fighter III arcade games, with training mode, rollback online play and widescreen. Needs your own arcade ROM sets. v1.0.0.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "SF3comp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/tmcleroy/sf3comp"
+      }
+    ]
+  },
+  {
     "id": "tmnt-arcade-port",
     "game": "Teenage Mutant Ninja Turtles (arcade)",
     "console": "Other",
@@ -11550,6 +11888,31 @@
       {
         "label": "GoSRecomp README and releases (checked 2026-11-06)",
         "url": "https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp"
+      }
+    ]
+  },
+  {
+    "id": "spelunkomp",
+    "game": "Cave arcade shooters (26 games)",
+    "console": "Other",
+    "project": "Spelunkomp",
+    "url": "https://github.com/tmcleroy/spelunkomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "note": "Native ports of 26 Cave shooters in one launcher, code translated ahead of time to C++, with training tools. You supply the games. Beta releases (v0.16.0-beta.1).",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Spelunkomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/tmcleroy/spelunkomp"
       }
     ]
   },
@@ -12468,6 +12831,28 @@
     ]
   },
   {
+    "id": "nfs-classics-mac",
+    "game": "Need for Speed Classics (SE, II SE, III, High Stakes, Porsche Unleashed)",
+    "console": "Other",
+    "project": "nfs-classics-pc-recompile",
+    "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "macOS"
+    ],
+    "note": "Five Need for Speed PC games as native Apple Silicon apps, built on your Mac from your own copy. No game files in the release. Release v0.2.1.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "nfs-classics-pc-recompile README and releases (checked 2026-12-30)",
+        "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile"
+      }
+    ]
+  },
+  {
     "id": "pokemon-x-decomp",
     "game": "Pokémon X",
     "console": "Other",
@@ -12511,6 +12896,52 @@
       {
         "label": "psprecomp README (checked 2026-10-22)",
         "url": "https://github.com/sp00nznet/psprecomp"
+      }
+    ]
+  },
+  {
+    "id": "saros-recomp",
+    "game": "Saros",
+    "console": "Other",
+    "project": "Saros-Recomp",
+    "url": "https://github.com/portingpete/Saros-Recomp",
+    "method": "Game-specific runtime",
+    "stage": "Early",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Windows recompile using AnyPS5, with a launcher that asks for your own game folder or archive. Shows the prologue; targets 120 FPS. Release candidate v0.4.0-rc3.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Saros-Recomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/portingpete/Saros-Recomp"
+      }
+    ]
+  },
+  {
+    "id": "secret-of-evermore-recomp",
+    "game": "Secret of Evermore",
+    "console": "Other",
+    "project": "Secret of Evermore Recomp",
+    "url": "https://github.com/r-bin/SecretOfEvermoreRecomp",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "note": "Early preview v0.1.0 built on snesrecomp; the README says it matches the MesenCE reference on recorded replays. You must own the game; no ROM data is distributed.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Secret of Evermore Recomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/r-bin/SecretOfEvermoreRecomp"
       }
     ]
   },
@@ -12578,6 +13009,29 @@
       {
         "label": "sm64ds-pc-port README (checked 2026-12-01)",
         "url": "https://github.com/tangosdev/sm64ds-pc-port"
+      }
+    ]
+  },
+  {
+    "id": "thrill-drive-3-recomp",
+    "game": "Thrill Drive 3",
+    "console": "Other",
+    "project": "Thrill Drive 3 Recomp",
+    "url": "https://github.com/Endprodukt/thrill-drive-3-recomp",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Work in progress: static recompilation of the PS2-based Python 2 arcade board with PS2Recomp. README warns of bugs and crashes. No game data included. Release v0.1.2.",
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Thrill Drive 3 Recomp README and releases (checked 2026-12-30)",
+        "url": "https://github.com/Endprodukt/thrill-drive-3-recomp"
       }
     ]
   },
