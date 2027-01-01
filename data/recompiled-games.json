@@ -476,6 +476,28 @@
     ]
   },
   {
+    "id": "jabulaninx",
+    "game": "2010 FIFA World Cup South Africa",
+    "console": "Xbox 360",
+    "project": "JabulaniNX",
+    "url": "https://github.com/MisterARP/JabulaniNX",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Switch"
+    ],
+    "note": "Xbox 360 game on ReXGlue with a deko3d renderer. Matches run near 60 FPS; a full match start to finish and docked mode are untested. 1.0 (1 Jan). Needs your own disc image.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "JabulaniNX README and releases (checked 2027-01-01)",
+        "url": "https://github.com/MisterARP/JabulaniNX"
+      }
+    ]
+  },
+  {
     "id": "renut-nuts-and-bolts",
     "game": "Banjo-Kazooie: Nuts & Bolts",
     "console": "Xbox 360",
@@ -794,6 +816,28 @@
     ]
   },
   {
+    "id": "bonfire-dark-souls",
+    "game": "Dark Souls",
+    "console": "Xbox 360",
+    "project": "Bonfire",
+    "url": "https://github.com/dfdx047/Bonfire",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Android"
+    ],
+    "note": "One Android app for Dark Souls (Xbox 360 and PC), Dark Souls II: Scholar of the First Sin (Xbox 360) and Dark Souls III (PS4). v0.6.3 (1 Jan). Needs your own copy of each game.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Bonfire README and releases (checked 2027-01-01)",
+        "url": "https://github.com/dfdx047/Bonfire"
+      }
+    ]
+  },
+  {
     "id": "doax2-recomp",
     "game": "Dead or Alive Xtreme 2",
     "console": "Xbox 360",
@@ -1042,6 +1086,33 @@
       {
         "label": "Pinyon Shift README (checked 2026-10-17)",
         "url": "https://github.com/arcanite24/pinyon-shift"
+      }
+    ]
+  },
+  {
+    "id": "shift-engine",
+    "game": "Forza Horizon",
+    "console": "Xbox 360",
+    "project": "Shift Engine",
+    "url": "https://github.com/arcanite24/shift-engine",
+    "method": "Game-specific runtime",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Steam Deck",
+      "macOS",
+      "Android",
+      "Browser (WebGPU)"
+    ],
+    "note": "Newly written engine for the 2012 game, not a recompilation; by the author of Pinyon Shift. Career saves, AI races. v0.3.2 (3 Dec). Needs your own Xbox 360 disc image.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Shift Engine README and releases (checked 2027-01-01)",
+        "url": "https://github.com/arcanite24/shift-engine"
       }
     ]
   },
@@ -1961,6 +2032,30 @@
     ]
   },
   {
+    "id": "stranglehold-recomp",
+    "game": "Stranglehold",
+    "console": "Xbox 360",
+    "project": "Stranglehold Recompiled",
+    "url": "https://github.com/zonehammer/Stranglehold-recomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Steam Deck"
+    ],
+    "note": "README says it runs from the title screen into gameplay, with mouse aim; no full playthrough is mentioned. Built on your PC. 1.0.1 (18 Dec). Needs your own Xbox 360 disc image.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Stranglehold Recompiled README and releases (checked 2027-01-01)",
+        "url": "https://github.com/zonehammer/Stranglehold-recomp"
+      }
+    ]
+  },
+  {
     "id": "tekken-tag-tournament-2-pc",
     "game": "Tekken Tag Tournament 2",
     "console": "Xbox 360",
@@ -2280,6 +2375,29 @@
     ]
   },
   {
+    "id": "condemned-2-bloodier-edition",
+    "game": "Condemned 2: Bloodshot",
+    "console": "Xbox 360",
+    "project": "Condemned 2 Bloodshot: Bloodier Edition",
+    "url": "https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Mouse and keyboard controls, online multiplayer. README calls it an early build with no complete campaign playthrough yet; Linux is experimental. v0.5.3 (1 Jan). Needs your own game files.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Condemned 2 Bloodshot: Bloodier Edition README and releases (checked 2027-01-01)",
+        "url": "https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition"
+      }
+    ]
+  },
+  {
     "id": "crackdown-2-recomp",
     "game": "Crackdown 2",
     "console": "Xbox 360",
@@ -2480,6 +2598,28 @@
       {
         "label": "MKVDCU-Recomp README and releases (checked 2026-10-23)",
         "url": "https://github.com/KawaiiBunga/MKVDCU-Recomp"
+      }
+    ]
+  },
+  {
+    "id": "untamed-recomp",
+    "game": "MX vs. ATV Untamed",
+    "console": "Xbox 360",
+    "project": "Untamed Recompiled",
+    "url": "https://github.com/itchyparrot53/untamed-recomp",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Android"
+    ],
+    "note": "Built on the device from your own disc image. README: very early version, tested on one AYN Thor; free rides and a race played, full career untested. v1.3.0 (1 Jan).",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Untamed Recompiled README and releases (checked 2027-01-01)",
+        "url": "https://github.com/itchyparrot53/untamed-recomp"
       }
     ]
   },
@@ -5757,6 +5897,28 @@
     ]
   },
   {
+    "id": "dothack-recomp",
+    "game": ".hack//Infection",
+    "console": "PS2",
+    "project": ".hack//Recompilation",
+    "url": "https://github.com/Ayrtoo/dothack-recomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "All four games: Infection, Mutation, Outbreak and Quarantine, with shared saves. README lists each as playable. v0.2.2 (1 Jan). Needs your own European (PAL) discs.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": ".hack//Recompilation README and releases (checked 2027-01-01)",
+        "url": "https://github.com/Ayrtoo/dothack-recomp"
+      }
+    ]
+  },
+  {
     "id": "ac5-recomp",
     "game": "Ace Combat 5: The Unsung War",
     "console": "PS2",
@@ -5913,6 +6075,28 @@
       {
         "label": "ffx-recomp README and releases (checked 2026-12-30)",
         "url": "https://github.com/Squall1904/ffx-recomp"
+      }
+    ]
+  },
+  {
+    "id": "f1-05-pc",
+    "game": "Formula One 05",
+    "console": "PS2",
+    "project": "F1 05 PC",
+    "url": "https://github.com/KevinL50-sysadmin/F1-05-PC",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Runs at the original PAL 50 fps with GPU rendering and wheel support; slow CPUs drop below that. v1.4.0 (31 Dec). Needs your own European PS2 disc image (SCES-53033).",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "F1 05 PC README and releases (checked 2027-01-01)",
+        "url": "https://github.com/KevinL50-sysadmin/F1-05-PC"
       }
     ]
   },
@@ -6168,6 +6352,29 @@
       {
         "label": "HauntingGround-Recomp-Project README and releases (checked 2026-11-04)",
         "url": "https://github.com/N900x4/HauntingGround-Recomp-Project"
+      }
+    ]
+  },
+  {
+    "id": "openmh2",
+    "game": "Monster Hunter 2",
+    "console": "PS2",
+    "project": "OpenMH2",
+    "url": "https://github.com/Batenkaitos-dev/openmh2",
+    "method": "Decompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Monster Hunter 2 (Dos) built from the mh2-decomp C source. Offline only, no English translation included. v1.2.2 (31 Dec). Needs your own Japanese PS2 disc, version 1.04.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "OpenMH2 README and releases (checked 2027-01-01)",
+        "url": "https://github.com/Batenkaitos-dev/openmh2"
       }
     ]
   },
@@ -6995,6 +7202,29 @@
       {
         "label": "DQ8-Recompiled README and releases (checked 2026-10-27)",
         "url": "https://github.com/Sinan-Karakaya/DQ8-Recompiled"
+      }
+    ]
+  },
+  {
+    "id": "re-siren-forbidden",
+    "game": "Forbidden Siren",
+    "console": "PS2",
+    "project": "Re-Siren Forbidden",
+    "url": "https://github.com/kekgirl/re-siren-forbidden",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "README: every mission opens, but only the first three were played start to finish; Linux builds from source, not yet played. v2.0.0 (1 Jan). Needs your own European disc image.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Re-Siren Forbidden README and releases (checked 2027-01-01)",
+        "url": "https://github.com/kekgirl/re-siren-forbidden"
       }
     ]
   },
@@ -8199,6 +8429,30 @@
     ]
   },
   {
+    "id": "weiss-recomp",
+    "game": "Lightning Returns: Final Fantasy XIII",
+    "console": "PS3",
+    "project": "WeissRecomp",
+    "url": "https://github.com/ps4star/WeissRecomp",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "note": "Builds a native port from your own Steam copy. README: played through the opening and first field, much of the game not yet tried. macOS build untested. v13 (25 Dec).",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "WeissRecomp README and releases (checked 2027-01-01)",
+        "url": "https://github.com/ps4star/WeissRecomp"
+      }
+    ]
+  },
+  {
     "id": "tkdr-recomp",
     "game": "Tekken: Dark Resurrection",
     "console": "PSP",
@@ -8227,6 +8481,30 @@
       {
         "label": "Browser version (bring your own dump)",
         "url": "https://tkdr-recomp.pages.dev/"
+      }
+    ]
+  },
+  {
+    "id": "ccc-decomp",
+    "game": "Fate/Extra CCC",
+    "console": "PSP",
+    "project": "ccc-decomp",
+    "url": "https://github.com/KurigohantoKamehameha/ccc-decomp",
+    "method": "Decompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "note": "Native port from a complete matching decompilation. README calls it an early version; nobody has played it start to finish yet. port-0.2.0 (1 Jan). Needs your own Japanese disc image.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "ccc-decomp README and releases (checked 2027-01-01)",
+        "url": "https://github.com/KurigohantoKamehameha/ccc-decomp"
       }
     ]
   },
@@ -9004,6 +9282,28 @@
       {
         "label": "GR2-XBERecomp README and releases (checked 2026-12-21)",
         "url": "https://github.com/PepperBelly01/GR2-XBERecomp"
+      }
+    ]
+  },
+  {
+    "id": "rs3-xberecomp",
+    "game": "Tom Clancy's Rainbow Six 3",
+    "console": "Xbox",
+    "project": "RS3-XBERecomp",
+    "url": "https://github.com/PepperBelly01/RS3-XBERecomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Rainbow Six 3 and Black Arrow from one launcher, with mouse and keyboard controls. v1.1 (22 Dec). Needs your own USA/Europe discs; README says other releases will likely crash.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "RS3-XBERecomp README and releases (checked 2027-01-01)",
+        "url": "https://github.com/PepperBelly01/RS3-XBERecomp"
       }
     ]
   },
@@ -10680,6 +10980,30 @@
     ]
   },
   {
+    "id": "reluxe",
+    "game": "New Super Mario Bros. U Deluxe",
+    "console": "Switch",
+    "project": "Reluxe",
+    "url": "https://github.com/gminustwo/reluxe",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Steam Deck"
+    ],
+    "note": "Includes New Super Luigi U, local and online co-op. Recompiled on your PC at setup. v0.0.5 (30 Dec). Needs your own extracted 1.0.0 or 1.0.2 files.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Reluxe README and releases (checked 2027-01-01)",
+        "url": "https://github.com/gminustwo/reluxe"
+      }
+    ]
+  },
+  {
     "id": "pokel-arecomp",
     "game": "Pokémon Legends: Arceus",
     "console": "Switch",
@@ -11564,6 +11888,33 @@
     ]
   },
   {
+    "id": "akmw40",
+    "game": "Alex Kidd in Miracle World",
+    "console": "Other",
+    "project": "Alex Kidd in Miracle World: 40 Year Edition",
+    "url": "https://github.com/mr-finster/akmw40",
+    "method": "Static recompilation",
+    "stage": "Working",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Steam Deck",
+      "Android",
+      "Browser"
+    ],
+    "note": "Master System game with optional redrawn art, widescreen and rewind. The author says every level was played repeatedly. v1.3.4 (29 Dec). Needs your own USA/Europe Rev 1 ROM.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Alex Kidd in Miracle World: 40 Year Edition README and releases (checked 2027-01-01)",
+        "url": "https://github.com/mr-finster/akmw40"
+      }
+    ]
+  },
+  {
     "id": "keeperfx",
     "game": "Dungeon Keeper",
     "console": "Other",
@@ -12358,6 +12709,29 @@
     ]
   },
   {
+    "id": "apocrypha-giten",
+    "game": "Giten Megami Tensei: Tokyo Mokushiroku",
+    "console": "Other",
+    "project": "Apocrypha",
+    "url": "https://github.com/devberry-m/Apocrypha",
+    "method": "Game-specific runtime",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "Runs the 1999 Windows game through its own x86 interpreter, in English or Japanese. Automated runs reached two endings; no full human playthrough. v0.2.0 (1 Jan). Needs your own copy.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Apocrypha README and releases (checked 2027-01-01)",
+        "url": "https://github.com/devberry-m/Apocrypha"
+      }
+    ]
+  },
+  {
     "id": "gow-psp-recomp",
     "game": "God of War: Chains of Olympus / Ghost of Sparta",
     "console": "Other",
@@ -12518,6 +12892,29 @@
     ]
   },
   {
+    "id": "mh3u-native",
+    "game": "Monster Hunter 3 Ultimate",
+    "console": "Other",
+    "project": "MH3U for Android and PC",
+    "url": "https://github.com/khorne-hub/3u-native",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Android",
+      "Windows"
+    ],
+    "note": "3DS version recompiled for Android plus a Windows build; touch controls, multiplayer. v1.2.1 (13 Dec); game code is built from your copy. Needs your own decrypted USA .3ds/.cci.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "MH3U for Android and PC README and releases (checked 2027-01-01)",
+        "url": "https://github.com/khorne-hub/3u-native"
+      }
+    ]
+  },
+  {
     "id": "mh4u-native",
     "game": "Monster Hunter 4 Ultimate",
     "console": "Other",
@@ -12537,6 +12934,29 @@
       {
         "label": "4u-native README and releases (checked 2026-12-21)",
         "url": "https://github.com/khorne-hub/4u-native"
+      }
+    ]
+  },
+  {
+    "id": "mhxx-native",
+    "game": "Monster Hunter Generations",
+    "console": "Other",
+    "project": "MHXX + Generations for Android and PC",
+    "url": "https://github.com/khorne-hub/xx-native",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Android",
+      "Windows"
+    ],
+    "note": "3DS versions of Monster Hunter XX and Generations in one app, with multiplayer. v1.2.1 (13 Dec); game code is built from your copy. Needs your own decrypted .3ds/.cci.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "MHXX + Generations for Android and PC README and releases (checked 2027-01-01)",
+        "url": "https://github.com/khorne-hub/xx-native"
       }
     ]
   },
@@ -12633,6 +13053,28 @@
     ]
   },
   {
+    "id": "outrun-2-sp-sdx-recomp",
+    "game": "OutRun 2 SP SDX",
+    "console": "Other",
+    "project": "OutRun 2 SP SDX Recomp",
+    "url": "https://github.com/davidptrssvea/OutRun-2-SP-SDX-Recomp",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows"
+    ],
+    "note": "Sega arcade game, built on your PC. Split screen and 4K; AMD and Intel GPUs not yet tested on real hardware. v0.8.0-rc7 (1 Jan). Needs your own extracted 1.003 arcade files.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "OutRun 2 SP SDX Recomp README and releases (checked 2027-01-01)",
+        "url": "https://github.com/davidptrssvea/OutRun-2-SP-SDX-Recomp"
+      }
+    ]
+  },
+  {
     "id": "pokemon-black-white-eidos",
     "game": "Pokemon Black",
     "console": "Other",
@@ -12678,6 +13120,29 @@
       {
         "label": "Professor Layton and the Azran Legacy PC Port README and releases (checked 2026-12-31)",
         "url": "https://github.com/Mujaca/Professor-Layton-Azran-Recompilation"
+      }
+    ]
+  },
+  {
+    "id": "smashport",
+    "game": "Smash TV",
+    "console": "Other",
+    "project": "Smash T.V. Remaster",
+    "url": "https://github.com/meathax/smashport",
+    "method": "Static recompilation",
+    "stage": "Beta",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "note": "1990 arcade game: original 4:3 mode plus a widescreen mode with added weapons and characters, online play. Built on your PC. v1.0.36 (27 Dec). Needs your own L8 arcade ROM set.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Smash T.V. Remaster README and releases (checked 2027-01-01)",
+        "url": "https://github.com/meathax/smashport"
       }
     ]
   },
@@ -13102,6 +13567,31 @@
     ]
   },
   {
+    "id": "18wheeler-qilinrecomp",
+    "game": "18 Wheeler: American Pro Trucker",
+    "console": "Other",
+    "project": "18Wheeler--QilinRecomp",
+    "url": "https://github.com/Qilin1066/18Wheeler--QilinRecomp",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "note": "Dreamcast game. README: boots and enters the opening Key West race; completed deliveries still need checking. v0.4.0 (27 Dec). Needs your own European disc image.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "18Wheeler--QilinRecomp README and releases (checked 2027-01-01)",
+        "url": "https://github.com/Qilin1066/18Wheeler--QilinRecomp"
+      }
+    ]
+  },
+  {
     "id": "fighters-megamix-recomp",
     "game": "Fighters Megamix",
     "console": "Other",
@@ -13267,6 +13757,28 @@
       {
         "label": "DS Kart Recompiled README and releases (checked 2026-11-04)",
         "url": "https://github.com/AlonsoTlol/DS-Kart-Recompiled"
+      }
+    ]
+  },
+  {
+    "id": "spiderman-android",
+    "game": "Marvel's Spider-Man Remastered",
+    "console": "Other",
+    "project": "Spider-Man for Android",
+    "url": "https://github.com/ttom795/Spiderman_Android",
+    "method": "Static recompilation",
+    "stage": "Early",
+    "platforms": [
+      "Android"
+    ],
+    "note": "PC version recompiled for arm64. README calls it experimental: 480x270 picture, minimal textures, expect crashes. 0.1.3 (26 Dec). Needs your own PC copy.",
+    "added": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "entry": null,
+    "sources": [
+      {
+        "label": "Spider-Man for Android README and releases (checked 2027-01-01)",
+        "url": "https://github.com/ttom795/Spiderman_Android"
       }
     ]
   },
